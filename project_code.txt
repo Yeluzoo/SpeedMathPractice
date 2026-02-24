@@ -1,0 +1,62 @@
+======================================== 
+ANDROID STUDIO PROJECT: TOBE             
+Export Date: 周一 2026/01/26 21:16:06.86               
+======================================== 
+ 
+======================== 
+PROJECT CONFIGURATION FILES 
+======================== 
+ 
+========================== 
+FILE: "F:\project\myapplicant\build.gradle.kts" 
+========================== 
+ 
+ 
+========================== 
+FILE: "F:\project\myapplicant\app\build.gradle.kts" 
+========================== 
+ 
+ 
+========================== 
+FILE: "F:\project\myapplicant\gradle.properties" 
+========================== 
+ 
+ 
+========================== 
+FILE: "F:\project\myapplicant\settings.gradle.kts" 
+========================== 
+ 
+ 
+========================== 
+FILE: "F:\project\myapplicant\local.properties" 
+========================== 
+ 
+ 
+========================== 
+FILE: "F:\project\myapplicant\app\proguard-rules.pro" 
+========================== 
+ 
+ 
+========================== 
+FILE: "F:\project\myapplicant\gradle\wrapper\gradle-wrapper.properties" 
+========================== 
+ 
+ 
+========================== 
+FILE: "F:\project\myapplicant\gradle\libs.versions.toml" 
+========================== 
+ 
+ 
+========================== 
+FILE: F:\project\myapplicant\app\src\main\AndroidManifest.xml 
+========================== 
+ 
+ 
+========================== 
+KOTLIN SOURCE FILES 
+========================== 
+ 
+========================== 
+TEST FILES 
+========================== 
+ 
